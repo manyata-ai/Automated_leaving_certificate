@@ -1,0 +1,7 @@
+streamlit>=1.50
+python-docx
+pillow
+numpy
+opencv-python-headless
+ultralytics>=8.3
+easyocr
